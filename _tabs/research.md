@@ -1,21 +1,26 @@
 ---
-# the default layout is 'page'
-title: Research 
-icon: fas fa-book
-order: 1
+title: Research
 ---
 
-### Mental State and Pragmatic Reasoning 
+## Research 
+<!-- 
+Areas: semantics and pragmatics, psycholinguistics, computational linguistics 
 
-##### One Example: Theory of Mind and Autism Pragmatics 
+Topics: theory of mind, propositional attitudes, language processing, pragmatics reasoning  -->
 
-A lot of times, autism is considered a communicative disorder. A lot of times, this is described as autistic people struggling with pragmatics. A lot of times, this is said to be due to a lack of theory of mind. Yet these are strong assumptions that may or may not be true. What defines theory of mind or pragmatic performance? Which autistic groups — or subgroups — are we talking about? How much theory of mind does pragmatics actually involve? Do autistic people really struggle with pragmatics? Do they really struggle with theory of mind? In my research, I hope to revisit some of these existing assumptions about pragmatics in autism.
+### Mental State Language in Semantics and Pragmatics 
+
+Here, "mental state language" refers to things such as propositional attitude verbs or evidentiality marking, in other words, features in languages that are about mental states. I am interested in how mental state language could differ crosslinguistically, and what that can inform us regarding human cognition and processing. 
+
+- I have several ongoing projects related to propositional attitude verbs in different languages. Stay tuned! 
+
+### Pragmatics Reasoning and Cognition 
+
+We generally agree that interlocutors make intentional choices in pragmatics, and this is achieved via (some sort of) reasoning and cooperation. However, in real life communication, we face a lot of cognitive constraints, and sometimes interlocutors are said to be egocentric. How much of communication is about considering the other interlocutor's perspective, and how much of it is for our own cognitive ease? How automatic is pragmatics processing, and what parts of it are effortful? 
+
+#### One Related Example: Theory of Mind and Autism  
+
+A lot of times, autism is considered a communicative disorder. A lot of times, this is described as autistic people struggling with pragmatics. A lot of times, this is said to be due to a lack of theory of mind. Yet these are strong assumptions that may or may not be true. In my research, I hope to revisit some of these existing assumptions about pragmatics in autism. 
 
 - My undergraduate thesis centers on if and how differences in information processing between autistic and neurotypical adults influence their choices in referential expression production. [Here](/assets/202608_perepaa_poster.pdf){:target="_blank"}'s what it currently looks like.
-- I have also worked on a proposal thinking about the case of pragmatics (and communication in general) in autistic people focusing on the differences in experiences rather than theory of mind. This work was done with [Dezhi Luo](https://ihzedoul.com/){:target="_blank"}. 
-
-### Mental State and Mental State Language 
-
-While broadly defined as "the ability to reason other's mental states", what theory of mind actually entails and how it's involved in language remains complicated (well at least I think it's complicated). I am very interested in the breakdown of theory of mind, how it's developed, and how language/communication and mental states interact with each other. 
-
-- Such as attitude verbs! 
+- I have also worked on a proposal thinking about the case of pragmatics (and communication in general) in autistic people focusing on the differences in experiences rather than theory of mind abilities. This work was done with [Dezhi Luo](https://ihzedoul.com/){:target="_blank"}. 

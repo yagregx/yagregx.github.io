@@ -1,10 +1,9 @@
 ---
-# the default layout is 'page'
 title: CV
-icon: fas fa-file-contract
-order: 2
 ---
-(A rather simplified version, last updated in July 2026. For a more detailed version, please reach out!)
+## Curriculum Vitae
+
+(A rather simplified version, last updated in November 2026. For a more detailed version, please reach out!)
 
 ### Education 
 
@@ -24,12 +23,12 @@ order: 2
 
 #### Conferences 
 **Xin, Y. G.**, Dudley, R. (2026). *Partner effects on referential expression production in autistic
-adults* [[Poster]](/assets/202608_perepaa_poster.pdf). CORE Project Workshop at ESSLLI 2026, Prague, Czech Republic.
+adults* [[Poster]](/assets/202608_perepaa_poster.pdf){:target="_blank"}. CORE Project Workshop at ESSLLI 2026, Prague, Czech Republic.
 
 **Xin, Y. G.** (2026). *Partner effects on referential expression production in autistic adults* [Talk].
 Southern California Undergraduate Linguistics Conference, Los Angeles, CA, United States
 
-**Xin, Y. G.**, Luo, D. (2025). *An Experience-First Approach to Autism Pragmatics* [[Poster]](/assets/COGSCI_2025_poster.pdf). COGSCI 2025, San Francisco, CA, United States. [Abstract](https://escholarship.org/uc/item/93k5t04h)
+**Xin, Y. G.**, Luo, D. (2025). *An Experience-First Approach to Autism Pragmatics* [[Poster]](/assets/COGSCI_2025_poster.pdf){:target="_blank"}. COGSCI 2025, San Francisco, CA, United States. [Abstract](https://escholarship.org/uc/item/93k5t04h){:target="_blank"}
 
 
 **Xin, Y. G.**, Morton, T., Ferreira, V. (2024). *Pragmatic Reasoning in Large Language Models* [Poster]. CAMP 7, La Jolla, CA, United States. 
