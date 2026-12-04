@@ -12,6 +12,33 @@ section {
   color: var(--clr-h1-and-bold);
 }
 
+section figure {
+  text-align: center;
+}
+
+section figure figcaption {
+  font-size: 0.85em;
+}
+
+section .image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+section .image-gallery figure {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+section .image-gallery img {
+  width: auto;
+  height: 180px;
+  max-width: 100%;
+}
+
 section a {
   color: var(--clr-h1-and-bold);
   text-decoration: underline;

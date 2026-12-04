@@ -13,11 +13,11 @@ title: CV
 **University of California San Diego** | Aug. 2022 — Jun. 2026
 - B.S. in Cognitive Science
 - B.A. (Hons) in Linguistics
-  - *Thesis*: *Partner Effects on Referential Expression Production in Autistic Adults*
-    - Advisor: Rachel Dudley 
-    - Meaning and Language Development Lab, UCSD Linguistics 
 - Minor in Music 
 - GPA: 3.96, Magna Cum Laude 
+- Thesis: *Partner Effects on Referential Expression Production in Autistic Adults*
+  - Advisor: Dr. Rachel Dudley 
+  - Meaning and Language Development Lab, UCSD Linguistics 
 
 ### Publications and Presentations 
 
@@ -48,7 +48,6 @@ Southern California Undergraduate Linguistics Conference, Los Angeles, CA, Unite
 - Mandarin Chinese: Native. 
 - Cantonese: Heritage (Receptive bilingual; limited productive speech).
 - Spanish: Intermediate (Research use: participant instructions, corpus analysis).
-- Japanese: Beginner. 
 
 ### Skills 
 Python, R, JavaScript, LaTeX, Java
