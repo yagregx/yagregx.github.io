@@ -21,22 +21,20 @@ section figure figcaption {
 }
 
 section .image-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: flex-start;
+  display: grid;
+  grid-template-columns: minmax(0, 320fr) minmax(0, 270fr);
   gap: 1rem;
+  max-width: 606px;
+  margin: 0 auto;
 }
 
 section .image-gallery figure {
-  flex: 0 0 auto;
   margin: 0;
 }
 
 section .image-gallery img {
-  width: auto;
-  height: 180px;
-  max-width: 100%;
+  width: 100%;
+  height: auto;
 }
 
 section a {
